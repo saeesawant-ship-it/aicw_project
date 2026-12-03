@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d45a8"><meta name="description" content="HerHiddenHours — make invisible household work visible, valued and shared.">
+  <title>HerHiddenHours — Invisible No More</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app"></div>
+  <script src="data/demo-users.js"></script>
+  <script src="app.js"></script>
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/be5ee558-db94-4a6c-aabe-e408e6f510e4/config")
+      .then((res) => res.json())
+      .then(({ webchat }) => VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "be5ee558-db94-4a6c-aabe-e408e6f510e4" }))
+      .catch(() => console.info('Help chat is temporarily unavailable.'));
+  </script>
+</body>
+</html>

@@ -30,3 +30,7 @@ These are synthetic demonstration profiles. The uploaded survey was used only to
 
 ## Prototype limitations
 This is a browser-only prototype. Create-account and sign-in functionality is provided for demonstration, with account details and records saved in browser `localStorage`. Passwords are stored locally in readable browser storage, so do not use real or reused passwords or sensitive personal information. This is not secure production authentication or a multi-user database. The profile comparison is synthetic demonstration data, not a live comparison with other real users. Botpress availability depends on the supplied hosted bot endpoint and network access.
+
+## Screenshot
+<img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 33 12" src="https://github.com/user-attachments/assets/d63bffd7-3a96-44da-ac21-341c7dc3f61a" />
+

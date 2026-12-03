@@ -33,4 +33,12 @@ This is a browser-only prototype. Create-account and sign-in functionality is pr
 
 ## Screenshot
 <img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 33 12" src="https://github.com/user-attachments/assets/d63bffd7-3a96-44da-ac21-341c7dc3f61a" />
+<img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 37 04" src="https://github.com/user-attachments/assets/38bd995c-940e-4380-8f34-cdb351f2aae9" />
+<img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 37 22" src="https://github.com/user-attachments/assets/884283ce-97b2-4433-8d80-94d35753048e" />
+<img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 38 09" src="https://github.com/user-attachments/assets/a2232d72-69f1-42b8-a2cd-18caeb51f540" />
+<img width="1024" height="640" alt="Screenshot 2026-12-03 at 11 35 56" src="https://github.com/user-attachments/assets/ae1e3869-e38c-4edc-99b9-f1fa67c06b12" />
+
+
+
+
 
